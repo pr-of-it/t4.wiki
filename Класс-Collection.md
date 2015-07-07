@@ -4,13 +4,13 @@
 
 ## Специфические методы
 
-### `public function prepend($value)`
+`public function prepend($value)`
 Добавляет в начало коллекции элемент $value
 
-### `public function append($value)`
+`public function append($value)`
 Добавляет в конец коллекции элемент $value
 
-### `public function existsElement(array $properties = [])`
+`public function existsElement(array $properties = [])`
 Проверяет существование в коллекции элемента с заданными свойствами. 
 Аргументом служит массив, ключами которого являются имена свойств, а значениями - значения свойств. Возвращает `true`, если в коллекции существует элемент с заданным набором свойств, `false` - в противном случае.
 
